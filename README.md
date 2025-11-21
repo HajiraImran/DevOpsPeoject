@@ -28,3 +28,10 @@ The pipeline runs automatically when:
    cd my-app
 
 Jenkins working
+
+## How to Run Minikube and Deploy
+minikube start
+kubectl apply -f k8s/deployment.yml
+kubectl apply -f k8s/service.yml
+kubectl get pods
+minikube service vite-app-service
